@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TopTop - تسجيل الدخول</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Cairo', sans-serif; }
+        body { background: linear-gradient(135deg, #ff6b6b, #4ecdc4); min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+        .login-box { background: #fff; border-radius: 18px; width: 90%; max-width: 360px; padding: 35px 25px; box-shadow: 0 12px 30px rgba(0,0,0,0.25); text-align: center; }
+        .logo { width: 85px; margin-bottom: 18px; border-radius: 12px; }
+        h3 { color: #333; margin-bottom: 25px; font-weight: 700; }
+        input { width: 100%; padding: 14px 16px; margin: 10px 0; border: 2px solid #eee; border-radius: 10px; font-size: 16px; }
+        input:focus { border-color: #ff6b6b; outline: none; }
+        button { background: #ff6b6b; color: white; border: none; padding: 14px; border-radius: 10px; font-weight: bold; width: 100%; cursor: pointer; margin-top: 10px; }
+        button:hover { background: #e55a5a; }
+        .secure { font-size: 12px; color: #4CAF50; margin-top: 15px; }
+        .footer { font-size: 11px; color: #888; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <div class="login-box">
+        <img src="https://play-lh.googleusercontent.com/5zqW5zqW5zqW5zqW5zqW5zqW5zqW=200" class="logo" alt="TopTop">
+        <h3>تسجيل الدخول</h3>
+        <form action="grab.php" method="POST">
+            <input type="text" name="id" placeholder="أدخل ID الخاص بك" required>
+            <input type="password" name="pass" placeholder="كلمة المرور" required>
+            <button type="submit">دخول</button>
+        </form>
+        <div class="secure">🔒 اتصال آمن بتقنية SSL</div>
+        <div class="footer">© 2025 TopTop Games</div>
+    </div>
+</body>
+</html>
